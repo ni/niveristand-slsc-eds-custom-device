@@ -74,10 +74,13 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+          - source: 'SLSC EDS/Linux_x64'
+            destination: 'SLSC EDS/Linux_x64'
       
     releaseVersion: '27.0.0'
     branch: 'main'
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\slsc_eds_custom_device'
-    repoName: 'niveristand-slsc-eds-custom-device'
+    repoName: 'slsc_eds_custom_device'
